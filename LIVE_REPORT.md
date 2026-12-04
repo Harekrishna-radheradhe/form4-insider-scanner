@@ -2,15 +2,28 @@
 
 **Collection complete for requested published indexes**
 
-Latest filing day covered — **2026-12-02**. Generated — 2026-12-03T10:52:38-05:00.
+Latest filing day covered — **2026-12-03**. Generated — 2026-12-04T16:29:23-05:00.
 
-2,174 filings collected. **5 candidate companies** meet the three-buyer rule.
+3,362 filings collected. **8 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
 
+## GPRE — Green Plains Inc.
+
+**6 buyers · $452,613.22 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Sweeney Patrick Francis | Director | 2026-12-02 | $105,840.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1309402/0002066643-26-000004.txt) |
+| Anderson James D | Director | 2026-12-02 | $59,350.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1447751/0001628280-26-076930.txt) |
+| GRASSI CARL J. | Director | 2026-12-02 | $116,900.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1810207/0001628280-26-076934.txt) |
+| Osowski Chris | President and CEO | 2026-12-02 | $49,986.42 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1309402/0001628280-26-076931.txt) |
+| Reis Ann | Chief Financial Officer | 2026-12-02 | $15,076.38 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1309402/0001628280-26-076932.txt) |
+| Havasi Imre | SVP Trading and Commercial Ops | 2026-12-02 | $105,460.42 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1309402/0001628280-26-076933.txt) |
+
 ## EONR — EON Resources Inc.
 
-**5 buyers · $113,974.48 reported purchases**
+**6 buyers · $115,894.48 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
@@ -21,6 +34,19 @@ Each company below has at least three distinct officers or directors reporting p
 | Williams Mark | VP of Finance and Admin | 2026-11-30 | $2,119.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842556/0001437749-26-038612.txt) |
 | Trotter Mitchell | Chief Financial Officer | 2026-11-27 | $220.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842556/0001437749-26-038614.txt) |
 | Trotter Mitchell | Chief Financial Officer | 2026-11-30 | $8,366.20 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842556/0001437749-26-038614.txt) |
+| Caravaggio Dante | Chief Executive Officer | 2026-11-30 | $1,920.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2007601/0001213900-26-126572.txt) |
+
+## BHR — Braemar Hotels &amp; Resorts Inc.
+
+**4 buyers · $255,351.75 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Stockton Richard J | President and CEO | 2026-11-27 | $88,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133376.txt) |
+| Haiman Robert G. | Chief Legal Officer | 2026-11-30 | $49,868.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133377.txt) |
+| Coe Justin | CFO and CAO | 2026-11-27 | $25,033.75 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133485.txt) |
+| Hirsch Daniel J. | Director | 2026-12-02 | $27,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-134466.txt) |
+| Hirsch Daniel J. | Director | 2026-12-03 | $65,450.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-134466.txt) |
 
 ## CWBC — Community West Bancshares
 
@@ -33,16 +59,6 @@ Each company below has at least three distinct officers or directors reporting p
 | LIVINGSTON SHANNON R | EXECUTIVE VICE PRESIDENT | 2026-11-30 | $1,948.05 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-076571.txt) |
 | GILL JAGROOP | Director | 2026-12-02 | $155,675.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-076658.txt) |
 
-## BHR — Braemar Hotels &amp; Resorts Inc.
-
-**3 buyers · $162,901.75 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Stockton Richard J | President and CEO | 2026-11-27 | $88,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133376.txt) |
-| Haiman Robert G. | Chief Legal Officer | 2026-11-30 | $49,868.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133377.txt) |
-| Coe Justin | CFO and CAO | 2026-11-27 | $25,033.75 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1574085/0001104659-26-133485.txt) |
-
 ## SRTA — Strata Critical Medical, Inc.
 
 **3 buyers · $148,547.04 reported purchases**
@@ -52,6 +68,27 @@ Each company below has at least three distinct officers or directors reporting p
 | Heyburn William A. | Co-CEO and CFO | 2026-11-27 | $99,995.79 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1859732/0001628280-26-076348.txt) |
 | LAUCK ANDREW | Director | 2026-11-30 | $23,850.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1970526/0001628280-26-076347.txt) |
 | Tomkiel Melissa M. | Co-CEO and General Counsel | 2026-11-27 | $24,701.25 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1779128/0001628280-26-076349.txt) |
+
+## DRIO — DarioHealth Corp.
+
+**3 buyers · $20,955.22 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| PALUMBO JOHN R | Director | 2026-11-27 | $2,220.22 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533998/0001104659-26-132809.txt) |
+| MCGRATH DENNIS M | Director | 2026-11-27 | $5,115.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533998/0001104659-26-132810.txt) |
+| MCGRATH DENNIS M | Director | 2026-11-30 | $10,920.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533998/0001104659-26-132810.txt) |
+| Raphael Erez | Chief Executive Officer | 2026-12-02 | $2,700.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533998/0001104659-26-134316.txt) |
+
+## ATLO — AMES NATIONAL CORP
+
+**3 buyers · $19,269.94 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Cassabaum Michelle R | Director | 2026-12-01 | $6,289.73 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0001773399-26-000009.txt) |
+| Swartz Kevin L | Director | 2026-12-01 | $6,466.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0001670150-26-000001.txt) |
+| Trost Scot A. | Director | 2026-12-01 | $6,514.22 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0002015957-26-000001.txt) |
 
 ## CWD — CaliberCos Inc.
 
@@ -72,9 +109,9 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-11-26",
-  "as_of": "2026-12-02",
-  "generated_at": "2026-12-03T10:52:38-05:00",
+  "start": "2026-11-27",
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-04T16:29:23-05:00",
   "indexes": [
     {
       "date": "2026-11-27",
@@ -95,12 +132,16 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
       "date": "2026-12-02",
       "filings": 861,
       "amendments": 9
+    },
+    {
+      "date": "2026-12-03",
+      "filings": 1169,
+      "amendments": 19
     }
   ],
   "errors": [],
-  "stored_filings": 2174,
+  "stored_filings": 3362,
   "closed_dates": [
-    "2026-11-26",
     "2026-11-28",
     "2026-11-29"
   ]
