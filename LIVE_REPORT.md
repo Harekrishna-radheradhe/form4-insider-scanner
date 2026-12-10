@@ -2,9 +2,9 @@
 
 **PARTIAL COLLECTION — review errors before using candidates**
 
-Latest filing day covered — **2026-12-07**. Generated — 2026-12-08T19:06:12-05:00.
+Latest filing day covered — **2026-12-08**. Generated — 2026-12-09T23:09:30-05:00.
 
-3,074 filings collected. **3 candidate companies** meet the three-buyer rule.
+2,584 filings collected. **2 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
 
@@ -35,16 +35,6 @@ Each company below has at least three distinct officers or directors reporting p
 | Fitzgerald Charles | Director | 2026-12-03 | $299,208.75 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533615/0001628280-26-077486.txt) |
 | Whitlock Matthew Fitzsimmons | Chief Investment Officer | 2026-12-04 | $33,530.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1533615/0001628280-26-077496.txt) |
 
-## ATLO — AMES NATIONAL CORP
-
-**3 buyers · $19,269.94 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Cassabaum Michelle R | Director | 2026-12-01 | $6,289.73 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0001773399-26-000009.txt) |
-| Swartz Kevin L | Director | 2026-12-01 | $6,466.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0001670150-26-000001.txt) |
-| Trost Scot A. | Director | 2026-12-01 | $6,514.22 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1132651/0002015957-26-000001.txt) |
-
 ## How to read this report
 
 The dollar amount is what insiders reported purchasing. It is not a suggested investment amount. Joint-owner filings, detected private deals, and issuers with collected amendments are excluded. These filters can omit valid purchases. Entry and exit rules still require profitability testing.
@@ -53,15 +43,10 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-01",
-  "as_of": "2026-12-07",
-  "generated_at": "2026-12-08T19:06:12-05:00",
+  "start": "2026-12-02",
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T23:09:30-05:00",
   "indexes": [
-    {
-      "date": "2026-12-01",
-      "filings": 481,
-      "amendments": 9
-    },
     {
       "date": "2026-12-02",
       "filings": 861,
@@ -82,9 +67,13 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
     {
       "date": "2026-12-07",
       "error": "could not fetch EDGAR daily index for 2026-12-07: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx"
+    },
+    {
+      "date": "2026-12-08",
+      "error": "could not fetch EDGAR daily index for 2026-12-08: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261208.idx"
     }
   ],
-  "stored_filings": 3074,
+  "stored_filings": 2584,
   "closed_dates": [
     "2026-12-05",
     "2026-12-06"

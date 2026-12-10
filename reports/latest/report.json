@@ -1,14 +1,9 @@
 {
   "coverage": {
-    "start": "2026-12-01",
-    "as_of": "2026-12-07",
-    "generated_at": "2026-12-08T19:06:12-05:00",
+    "start": "2026-12-02",
+    "as_of": "2026-12-08",
+    "generated_at": "2026-12-09T23:09:30-05:00",
     "indexes": [
-      {
-        "date": "2026-12-01",
-        "filings": 481,
-        "amendments": 9
-      },
       {
         "date": "2026-12-02",
         "filings": 861,
@@ -29,9 +24,13 @@
       {
         "date": "2026-12-07",
         "error": "could not fetch EDGAR daily index for 2026-12-07: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx"
+      },
+      {
+        "date": "2026-12-08",
+        "error": "could not fetch EDGAR daily index for 2026-12-08: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261208.idx"
       }
     ],
-    "stored_filings": 3074,
+    "stored_filings": 2584,
     "closed_dates": [
       "2026-12-05",
       "2026-12-06"
@@ -350,96 +349,6 @@
           "document_type": "4",
           "footnotes": "",
           "filing_url": "https://www.sec.gov/Archives/edgar/data/1533615/0001628280-26-077496.txt"
-        }
-      ]
-    },
-    {
-      "issuer_cik": "1132651",
-      "ticker": "ATLO",
-      "company": "AMES NATIONAL CORP",
-      "buyers": 3,
-      "total_value": 19269.945,
-      "purchases": [
-        {
-          "accession_number": "0001773399-26-000009",
-          "filing_date": "2026-12-01",
-          "accepted_datetime": "2026-12-01T12:48:57-05:00",
-          "issuer_cik": "1132651",
-          "issuer_name": "AMES NATIONAL CORP",
-          "issuer_ticker": "ATLO",
-          "insider_cik": "0001773399",
-          "insider_name": "Cassabaum Michelle R",
-          "insider_title": null,
-          "is_director": 1,
-          "is_officer": 0,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Common Stock",
-          "transaction_date": "2026-12-01",
-          "transaction_code": "P",
-          "shares_amount": 195.0,
-          "price_per_share": 32.255,
-          "total_value": 6289.725,
-          "acquired_disposed": "A",
-          "shares_owned_after": 10551.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1132651/0001773399-26-000009.txt"
-        },
-        {
-          "accession_number": "0001670150-26-000001",
-          "filing_date": "2026-12-01",
-          "accepted_datetime": "2026-12-01T16:07:38-05:00",
-          "issuer_cik": "1132651",
-          "issuer_name": "AMES NATIONAL CORP",
-          "issuer_ticker": "ATLO",
-          "insider_cik": "0001670150",
-          "insider_name": "Swartz Kevin L",
-          "insider_title": null,
-          "is_director": 1,
-          "is_officer": 0,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Common Stock",
-          "transaction_date": "2026-12-01",
-          "transaction_code": "P",
-          "shares_amount": 200.0,
-          "price_per_share": 32.33,
-          "total_value": 6466.0,
-          "acquired_disposed": "A",
-          "shares_owned_after": 5580.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1132651/0001670150-26-000001.txt"
-        },
-        {
-          "accession_number": "0002015957-26-000001",
-          "filing_date": "2026-12-03",
-          "accepted_datetime": "2026-12-03T14:54:42-05:00",
-          "issuer_cik": "1132651",
-          "issuer_name": "AMES NATIONAL CORP",
-          "issuer_ticker": "ATLO",
-          "insider_cik": "0002015957",
-          "insider_name": "Trost Scot A.",
-          "insider_title": null,
-          "is_director": 1,
-          "is_officer": 0,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Common Stock",
-          "transaction_date": "2026-12-01",
-          "transaction_code": "P",
-          "shares_amount": 200.0,
-          "price_per_share": 32.5711,
-          "total_value": 6514.22,
-          "acquired_disposed": "A",
-          "shares_owned_after": 1200.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1132651/0002015957-26-000001.txt"
         }
       ]
     }
