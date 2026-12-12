@@ -2,9 +2,9 @@
 
 **PARTIAL COLLECTION — review errors before using candidates**
 
-Latest filing day covered — **2026-12-10**. Generated — 2026-12-11T01:36:27-05:00.
+Latest filing day covered — **2026-12-11**. Generated — 2026-12-12T01:33:38-05:00.
 
-526 filings collected. **0 candidate companies** meet the three-buyer rule.
+0 filings collected. **0 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
 
@@ -20,16 +20,10 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-04",
-  "as_of": "2026-12-10",
-  "generated_at": "2026-12-11T01:36:27-05:00",
-  "indexes": [
-    {
-      "date": "2026-12-04",
-      "filings": 525,
-      "amendments": 1
-    }
-  ],
+  "start": "2026-12-05",
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-12T01:33:38-05:00",
+  "indexes": [],
   "errors": [
     {
       "date": "2026-12-07",
@@ -46,9 +40,13 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
     {
       "date": "2026-12-10",
       "error": "could not fetch EDGAR daily index for 2026-12-10: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261210.idx"
+    },
+    {
+      "date": "2026-12-11",
+      "error": "could not fetch EDGAR daily index for 2026-12-11: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261211.idx"
     }
   ],
-  "stored_filings": 526,
+  "stored_filings": 0,
   "closed_dates": [
     "2026-12-05",
     "2026-12-06"
