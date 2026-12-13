@@ -2,7 +2,7 @@
 
 **PARTIAL COLLECTION — review errors before using candidates**
 
-Latest filing day covered — **2026-12-11**. Generated — 2026-12-12T01:33:38-05:00.
+Latest filing day covered — **2026-12-11**. Generated — 2026-12-13T00:13:28-05:00.
 
 0 filings collected. **0 candidate companies** meet the three-buyer rule.
 
@@ -22,7 +22,7 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 {
   "start": "2026-12-05",
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-12T01:33:38-05:00",
+  "generated_at": "2026-12-13T00:13:28-05:00",
   "indexes": [],
   "errors": [
     {
