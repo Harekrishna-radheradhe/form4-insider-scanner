@@ -2,15 +2,15 @@
 
 **Collection complete for requested published indexes**
 
-Latest filing day covered — **2026-12-14**. Generated — 2026-12-15T05:48:59-05:00.
+Latest filing day covered — **2026-12-15**. Generated — 2026-12-16T01:33:46-05:00.
 
-3,132 filings collected. **7 candidate companies** meet the three-buyer rule.
+3,265 filings collected. **10 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
 
 ## MTDR — Matador Resources Co
 
-**4 buyers · $1,039,760.40 reported purchases**
+**7 buyers · $1,135,380.00 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
@@ -20,6 +20,50 @@ Each company below has at least three distinct officers or directors reporting p
 | Elsener William Thomas | EVP, Reservoir Engineering | 2026-12-11 | $39,420.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1934692/0001934692-26-000010.txt) |
 | Foran Joseph Wm | Chairman and CEO | 2026-12-10 | $118,200.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt) |
 | Foran Joseph Wm | Chairman and CEO | 2026-12-11 | $523,440.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt) |
+| Appel Shelley F | Director | 2026-12-14 | $37,969.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt) |
+| Appel Shelley F | Director | 2026-12-14 | $3,801.60 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt) |
+| Appel Shelley F | Director | 2026-12-15 | $2,132.50 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt) |
+| Colodney Benjamin T | SVP &amp; Chief Accounting Officer | 2026-12-11 | $10,747.50 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2074755/0002074755-26-000010.txt) |
+| Colodney Benjamin T | SVP &amp; Chief Accounting Officer | 2026-12-11 | $8,554.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2074755/0002074755-26-000010.txt) |
+| Stetson Glenn W | EVP and COO | 2026-12-11 | $32,415.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1520006/0002020289-26-000011.txt) |
+
+## OPAL — OPAL Fuels Inc.
+
+**5 buyers · $192,531.39 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Comora Adam | Co-Chief Executive Officer | 2026-12-09 | $2,646.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078518.txt) |
+| Comora Mark S | Director | 2026-12-09 | $13,858.39 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-078521.txt) |
+| Nisar Nadeem | Director | 2026-12-09 | $26,750.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827382/0001628280-26-078516.txt) |
+| Comora Adam | Co-Chief Executive Officer | 2026-12-10 | $12,177.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078717.txt) |
+| Comora Mark S | Director | 2026-12-10 | $15,900.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-078719.txt) |
+| Birck Darrell | Executive Vice President | 2026-12-11 | $4,450.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2047903/0001628280-26-079072.txt) |
+| Comora Mark S | Director | 2026-12-11 | $22,750.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-079074.txt) |
+| Unger David C | Executive Vice President | 2026-12-11 | $94,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842279/0001628280-26-079070.txt) |
+
+## EMYB — Embassy Bancorp, Inc.
+
+**5 buyers · $59,564.40 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Yurconic John T | Director | 2026-12-11 | $10,130.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0001464630-26-000003.txt) |
+| Lobach David M Jr | Chairman, President and CEO | 2026-12-11 | $33,226.40 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0001464631-26-000014.txt) |
+| Lesavoy Bernard M | Director | 2026-12-11 | $10,130.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0001464633-26-000005.txt) |
+| Skumin Jeffrey C. | EVP, CFO | 2026-12-11 | $5,065.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0001761460-26-000003.txt) |
+| Stefanov Brandi | EVP, Branch Administration | 2026-12-11 | $1,013.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0002045927-26-000002.txt) |
+
+## LFMD — LifeMD, Inc.
+
+**4 buyers · $187,070.13 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| FEBBO WILLIAM J | Director | 2026-12-11 | $100,470.13 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1413987/0000912282-26-001658.txt) |
+| DiTrolio Joseph | Director | 2026-12-11 | $35,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1721836/0000912282-26-001667.txt) |
+| MACRAE CALUM ARCHIBALD | Director | 2026-12-11 | $14,600.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/948320/0000912282-26-001669.txt) |
+| Simon Roberto | Director | 2026-12-11 | $37,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/948320/0000912282-26-001674.txt) |
 
 ## CLF — CLEVELAND-CLIFFS INC.
 
@@ -41,16 +85,16 @@ Each company below has at least three distinct officers or directors reporting p
 | MELBYE SCOTT | EXECUTIVE VICE PRESIDENT | 2026-12-11 | $75,255.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1619749/0001437749-26-039488.txt) |
 | Man Josephine | Chief Financial Officer | 2026-12-11 | $52,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2040485/0001437749-26-039461.txt) |
 
-## ETD — ETHAN ALLEN INTERIORS INC
+## COFS — CHOICEONE FINANCIAL SERVICES INC
 
-**3 buyers · $192,910.33 reported purchases**
+**3 buyers · $197,668.70 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
-| OReilly Lindsay | Director | 2026-12-08 | $71,975.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/896156/0001437749-26-039145.txt) |
-| Treanor Adam | Director | 2026-12-08 | $24,779.83 | [SEC filing](https://www.sec.gov/Archives/edgar/data/896156/0001437749-26-039265.txt) |
-| Treanor Adam | Director | 2026-12-09 | $25,375.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/896156/0001437749-26-039265.txt) |
-| Oblak Steve | Director | 2026-12-10 | $70,780.50 | [SEC filing](https://www.sec.gov/Archives/edgar/data/896156/0001437749-26-039531.txt) |
+| Burke Michael J. Jr. | President | 2026-12-11 | $4,815.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1789012/0001140361-26-048098.txt) |
+| Burrough Eric E | Director | 2026-12-11 | $74,357.80 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1788993/0001140361-26-048128.txt) |
+| Burrough Eric E | Director | 2026-12-14 | $86,295.90 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1788993/0001140361-26-048128.txt) |
+| McConnell Gregory A | Director | 2026-12-11 | $32,200.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/803164/0001140361-26-048100.txt) |
 
 ## OSTX — OS Therapies Inc
 
@@ -63,31 +107,26 @@ Each company below has at least three distinct officers or directors reporting p
 | Francis Knuettel II | Chief Financial Officer | 2026-12-10 | $25,200.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1433316/0001213900-26-128638.txt) |
 | Romness Paul A. | President and CEO | 2026-12-09 | $44,500.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1795091/0001213900-26-128640.txt) |
 
-## OPAL — OPAL Fuels Inc.
+## LOVE — Lovesac Co
 
-**3 buyers · $75,510.99 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Comora Adam | Co-Chief Executive Officer | 2026-12-08 | $4,179.60 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078289.txt) |
-| Comora Adam | Co-Chief Executive Officer | 2026-12-09 | $2,646.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078518.txt) |
-| Comora Mark S | Director | 2026-12-09 | $13,858.39 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-078521.txt) |
-| Nisar Nadeem | Director | 2026-12-09 | $26,750.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827382/0001628280-26-078516.txt) |
-| Comora Adam | Co-Chief Executive Officer | 2026-12-10 | $12,177.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078717.txt) |
-| Comora Mark S | Director | 2026-12-10 | $15,900.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-078719.txt) |
-
-## FRST — Primis Financial Corp.
-
-**3 buyers · $56,138.67 reported purchases**
+**3 buyers · $61,502.86 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
-| Weichert Margaret M | Director | 2026-12-08 | $3,825.10 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-490572.txt) |
-| Saunders Jason Brock | Director | 2026-12-08 | $6,580.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-490709.txt) |
-| Diaz Deborah | Director | 2026-12-09 | $25,053.57 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1828079/0001193125-26-493995.txt) |
-| Weichert Margaret M | Director | 2026-12-11 | $7,800.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-494074.txt) |
-| Weichert Margaret M | Director | 2026-12-11 | $6,450.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-494074.txt) |
-| Weichert Margaret M | Director | 2026-12-11 | $6,430.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-494074.txt) |
+| Fox Mary | President | 2026-12-14 | $9,839.38 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1815110/0001628280-26-078965.txt) |
+| Farag Andrew | EVP and CFO | 2026-12-14 | $41,497.49 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2141858/0001628280-26-079374.txt) |
+| Nelson Shawn David | Chief Executive Officer | 2026-12-15 | $10,166.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1701758/0001628280-26-079376.txt) |
+
+## MBBC — Marathon Bancorp, Inc. /MD/
+
+**3 buyers · $55,199.36 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Cornish Terry | SVP and CCO | 2026-12-11 | $9,972.48 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1855828/0001437749-26-039930.txt) |
+| Knopf Michelle | EVP and COO | 2026-12-11 | $9,972.48 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1855827/0001437749-26-039929.txt) |
+| Zillges Nicholas W | President and CEO | 2026-12-11 | $26,449.40 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1835385/0001437749-26-039931.txt) |
+| Zillges Nicholas W | President and CEO | 2026-12-11 | $8,805.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1835385/0001437749-26-039931.txt) |
 
 ## How to read this report
 
@@ -97,15 +136,10 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-08",
-  "as_of": "2026-12-14",
-  "generated_at": "2026-12-15T05:48:59-05:00",
+  "start": "2026-12-09",
+  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T01:33:46-05:00",
   "indexes": [
-    {
-      "date": "2026-12-08",
-      "filings": 583,
-      "amendments": 15
-    },
     {
       "date": "2026-12-09",
       "filings": 571,
@@ -125,10 +159,15 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
       "date": "2026-12-14",
       "filings": 718,
       "amendments": 10
+    },
+    {
+      "date": "2026-12-15",
+      "filings": 719,
+      "amendments": 12
     }
   ],
   "errors": [],
-  "stored_filings": 3132,
+  "stored_filings": 3265,
   "closed_dates": [
     "2026-12-12",
     "2026-12-13"
