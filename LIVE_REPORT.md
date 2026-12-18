@@ -2,9 +2,9 @@
 
 **Collection complete for requested published indexes**
 
-Latest filing day covered — **2026-12-16**. Generated — 2026-12-17T13:26:12-05:00.
+Latest filing day covered — **2026-12-17**. Generated — 2026-12-18T13:07:41-05:00.
 
-3,512 filings collected. **11 candidate companies** meet the three-buyer rule.
+4,083 filings collected. **15 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
 
@@ -25,12 +25,11 @@ Each company below has at least three distinct officers or directors reporting p
 
 ## MTDR — Matador Resources Co
 
-**6 buyers · $985,399.85 reported purchases**
+**6 buyers · $867,199.85 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
 | Elsener William Thomas | EVP, Reservoir Engineering | 2026-12-11 | $39,420.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1934692/0001934692-26-000010.txt) |
-| Foran Joseph Wm | Chairman and CEO | 2026-12-10 | $118,200.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt) |
 | Foran Joseph Wm | Chairman and CEO | 2026-12-11 | $523,440.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1540655/0001540655-26-000045.txt) |
 | Appel Shelley F | Director | 2026-12-14 | $37,969.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt) |
 | Appel Shelley F | Director | 2026-12-14 | $3,801.60 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1981193/0001981193-26-000009.txt) |
@@ -54,29 +53,27 @@ Each company below has at least three distinct officers or directors reporting p
 | Skumin Jeffrey C. | EVP, CFO | 2026-12-11 | $5,065.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0001761460-26-000003.txt) |
 | Stefanov Brandi | EVP, Branch Administration | 2026-12-11 | $1,013.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1449794/0002045927-26-000002.txt) |
 
-## OPAL — OPAL Fuels Inc.
+## FISI — FINANCIAL INSTITUTIONS INC
 
-**4 buyers · $168,790.89 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Comora Adam | Co-Chief Executive Officer | 2026-12-10 | $12,177.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1933088/0001628280-26-078717.txt) |
-| Comora Mark S | Director | 2026-12-10 | $15,900.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-078719.txt) |
-| Birck Darrell | Executive Vice President | 2026-12-11 | $4,450.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2047903/0001628280-26-079072.txt) |
-| Comora Mark S | Director | 2026-12-11 | $22,750.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-079074.txt) |
-| Unger David C | Executive Vice President | 2026-12-11 | $94,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842279/0001628280-26-079070.txt) |
-| Comora Mark S | Director | 2026-12-14 | $19,513.89 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-079454.txt) |
-
-## CLF — CLEVELAND-CLIFFS INC.
-
-**3 buyers · $2,827,376.00 reported purchases**
+**4 buyers · $134,556.20 reported purchases**
 
 | Buyer | Role | Trade date | Reported value | Evidence |
 | --- | --- | --- | ---: | --- |
-| Goncalves Celso L Jr | President and CFO | 2026-12-10 | $1,104,040.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/764065/0000764065-26-000121.txt) |
-| GONCALVES LOURENCO | Chairman and CEO | 2026-12-10 | $1,112,870.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/764065/0000764065-26-000123.txt) |
-| Koci Keith | EVP &amp; President, CC Services | 2026-12-10 | $99,591.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/764065/0000764065-26-000125.txt) |
-| Goncalves Celso L Jr | President and CFO | 2026-12-15 | $510,875.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/764065/0000764065-26-000127.txt) |
+| BIRMINGHAM MARTIN KEARNEY | President &amp; CEO | 2026-12-16 | $34,240.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1323659/0001193125-26-499331.txt) |
+| Schrader Robert L. | Director | 2026-12-16 | $51,412.20 | [SEC filing](https://www.sec.gov/Archives/edgar/data/862831/0001193125-26-499326.txt) |
+| Bovenzi David | Director | 2026-12-17 | $13,964.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1991206/0001193125-26-501304.txt) |
+| DORN ANDREW W JR | Director | 2026-12-17 | $34,940.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1221249/0001193125-26-501306.txt) |
+
+## EML — EASTERN CO
+
+**4 buyers · $119,604.29 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Scott Peggy | Director | 2026-12-16 | $25,162.74 | [SEC filing](https://www.sec.gov/Archives/edgar/data/31107/0000031107-26-000052.txt) |
+| MITAROTONDA JAMES A | Director | 2026-12-16 | $35,956.06 | [SEC filing](https://www.sec.gov/Archives/edgar/data/31107/0000031107-26-000054.txt) |
+| Galbato Chan | Director | 2026-12-16 | $32,607.53 | [SEC filing](https://www.sec.gov/Archives/edgar/data/31107/0000031107-26-000056.txt) |
+| EVERETS JOHN | Director | 2026-12-16 | $25,877.96 | [SEC filing](https://www.sec.gov/Archives/edgar/data/31107/0000031107-26-000058.txt) |
 
 ## UEC — URANIUM ENERGY CORP
 
@@ -98,6 +95,28 @@ Each company below has at least three distinct officers or directors reporting p
 | Burrough Eric E | Director | 2026-12-11 | $74,357.80 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1788993/0001140361-26-048128.txt) |
 | Burrough Eric E | Director | 2026-12-14 | $86,295.90 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1788993/0001140361-26-048128.txt) |
 | McConnell Gregory A | Director | 2026-12-11 | $32,200.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/803164/0001140361-26-048100.txt) |
+
+## TRIN — Trinity Capital Inc.
+
+**3 buyers · $171,714.65 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Estes Ronald E. | Director | 2026-12-11 | $16,630.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1796067/0001193125-26-497927.txt) |
+| Lockridge Irma | Director | 2026-12-11 | $67,899.93 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1899348/0001193125-26-497926.txt) |
+| Lockridge Irma | Director | 2026-12-14 | $32,064.72 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1899348/0001193125-26-497926.txt) |
+| Brown Kyle Steven | CEO, President and CIO | 2026-12-15 | $55,120.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1796795/0001193125-26-501656.txt) |
+
+## OPAL — OPAL Fuels Inc.
+
+**3 buyers · $140,713.89 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Birck Darrell | Executive Vice President | 2026-12-11 | $4,450.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2047903/0001628280-26-079072.txt) |
+| Comora Mark S | Director | 2026-12-11 | $22,750.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-079074.txt) |
+| Unger David C | Executive Vice President | 2026-12-11 | $94,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1842279/0001628280-26-079070.txt) |
+| Comora Mark S | Director | 2026-12-14 | $19,513.89 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1827111/0001628280-26-079454.txt) |
 
 ## LOVE — Lovesac Co
 
@@ -144,6 +163,27 @@ Each company below has at least three distinct officers or directors reporting p
 | Shelnutt Derek | CFO | 2026-12-16 | $8,350.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/711669/0002008989-26-000010.txt) |
 | Canup Edward G | CHIEF BANKING OFFICER | 2026-12-16 | $8,325.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/711669/0002051327-26-000028.txt) |
 
+## NBBK — NB Bancorp, Inc.
+
+**3 buyers · $34,965.92 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| EVANGELISTA PAUL A | EVP, Dir Spec. Bank. Ctr. | 2026-12-11 | $10,060.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1246206/0001104659-26-137012.txt) |
+| Roberts Christine | SEVP and COO | 2026-12-16 | $14,993.92 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1979330/0001104659-26-137955.txt) |
+| Schulman Matthew G | EVP, President Needham Prv Bnk | 2026-12-17 | $9,912.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1979330/0001104659-26-138583.txt) |
+
+## COPR — Idaho Copper Corp
+
+**3 buyers · $29,306.00 reported purchases**
+
+| Buyer | Role | Trade date | Reported value | Evidence |
+| --- | --- | --- | ---: | --- |
+| Atzmon Gil | Director | 2026-12-14 | $8,500.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1711947/0001493152-26-056820.txt) |
+| Atzmon Gil | Director | 2026-12-14 | $6,900.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1711947/0001493152-26-056820.txt) |
+| Herskovits David Herman | Director | 2026-12-14 | $7,056.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/2143291/0001493152-26-056821.txt) |
+| REDFIELD COREY BLAIR | Director | 2026-12-17 | $6,850.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1263364/0001493152-26-057249.txt) |
+
 ## How to read this report
 
 The dollar amount is what insiders reported purchasing. It is not a suggested investment amount. Joint-owner filings, detected private deals, and issuers with collected amendments are excluded. These filters can omit valid purchases. Entry and exit rules still require profitability testing.
@@ -152,15 +192,10 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-10",
-  "as_of": "2026-12-16",
-  "generated_at": "2026-12-17T13:26:12-05:00",
+  "start": "2026-12-11",
+  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T13:07:41-05:00",
   "indexes": [
-    {
-      "date": "2026-12-10",
-      "filings": 499,
-      "amendments": 5
-    },
     {
       "date": "2026-12-11",
       "filings": 698,
@@ -180,10 +215,15 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
       "date": "2026-12-16",
       "filings": 828,
       "amendments": 4
+    },
+    {
+      "date": "2026-12-17",
+      "filings": 1065,
+      "amendments": 10
     }
   ],
   "errors": [],
-  "stored_filings": 3512,
+  "stored_filings": 4083,
   "closed_dates": [
     "2026-12-12",
     "2026-12-13"
