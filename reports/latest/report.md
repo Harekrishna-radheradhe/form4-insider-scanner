@@ -2,7 +2,7 @@
 
 **Collection complete for requested published indexes**
 
-Latest filing day covered — **2026-12-18**. Generated — 2026-12-20T12:45:34-05:00.
+Latest filing day covered — **2026-12-18**. Generated — 2026-12-21T16:40:13-05:00.
 
 4,041 filings collected. **10 candidate companies** meet the three-buyer rule.
 
@@ -134,7 +134,7 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 {
   "start": "2026-12-12",
   "as_of": "2026-12-18",
-  "generated_at": "2026-12-20T12:45:34-05:00",
+  "generated_at": "2026-12-21T16:40:13-05:00",
   "indexes": [
     {
       "date": "2026-12-14",
