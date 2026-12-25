@@ -1,12 +1,14 @@
 # Live insider purchase report
 
-**Collection complete for requested published indexes**
+**PARTIAL COLLECTION — review errors before using candidates**
 
-Latest filing day covered — **2026-12-23**. Generated — 2026-12-24T14:31:47-05:00.
+Latest filing day covered — **2026-12-24**. Generated — 2026-12-25T14:19:13-05:00.
 
-3,466 filings collected. **9 candidate companies** meet the three-buyer rule.
+2,391 filings collected. **6 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
+
+**Collection has gaps. Review the errors below before using these results.**
 
 ## UBCP — UNITED BANCORP INC /OH/
 
@@ -39,16 +41,6 @@ Each company below has at least three distinct officers or directors reporting p
 | Brenmiller Doron | Chief Business Officer | 2026-12-23 | $2,914.28 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132290.txt) |
 | Brenmiller Nir | Chief Executive Officer | 2026-12-23 | $1,519.56 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132291.txt) |
 | Zimmerman Ofir | Chief Financial Officer | 2026-12-23 | $1,669.20 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132293.txt) |
-
-## BORR — Borr Drilling Ltd
-
-**3 buyers · $2,831,250.00 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Mawjee Jehan | Chief Accounting Officer | 2026-12-17 | $83,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080296.txt) |
-| Snowling Harvey Edward | Chief Operating Officer | 2026-12-17 | $249,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080305.txt) |
-| Troim Tor Olav | Director | 2026-12-21 | $2,499,250.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1715497/0001628280-26-080780.txt) |
 
 ## ESOA — Energy Services of America CORP
 
@@ -94,32 +86,6 @@ Each company below has at least three distinct officers or directors reporting p
 | Corbus Barclay | PRESIDENT AND CEO | 2026-12-18 | $11,391.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1368265/0001411833-26-000016.txt) |
 | Frabotta Bartolomeo A. | Chief Operating Officer | 2026-12-18 | $16,948.50 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1368265/0002138285-26-000006.txt) |
 
-## CMCT — Creative Media &amp; Community Trust Corp
-
-**3 buyers · $67,972.02 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| RESSLER RICHARD S | Director | 2026-12-17 | $22,657.34 | [SEC filing](https://www.sec.gov/Archives/edgar/data/908311/0000904290-26-000010.txt) |
-| Shemesh Avraham | Director | 2026-12-17 | $22,657.34 | [SEC filing](https://www.sec.gov/Archives/edgar/data/908311/0001601805-26-000007.txt) |
-| Kuba Shaul | Director | 2026-12-17 | $22,657.34 | [SEC filing](https://www.sec.gov/Archives/edgar/data/908311/0001601806-26-000007.txt) |
-
-## AGIG — ABUNDIA GLOBAL IMPACT GROUP, INC.
-
-**3 buyers · $46,301.59 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Bailey Robert J. | Director | 2026-12-17 | $2,000.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057583.txt) |
-| Bailey Robert J. | Director | 2026-12-17 | $2,191.71 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057583.txt) |
-| Bailey Robert J. | Director | 2026-12-17 | $7,793.94 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057583.txt) |
-| LONGO PETER F. | Director | 2026-12-17 | $4,850.02 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057584.txt) |
-| LONGO PETER F. | Director | 2026-12-18 | $7,650.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057584.txt) |
-| Gillespie Edward Oliver | Chief Executive Officer | 2026-12-17 | $5,500.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057654.txt) |
-| Gillespie Edward Oliver | Chief Executive Officer | 2026-12-18 | $8,400.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-057654.txt) |
-| Gillespie Edward Oliver | Chief Executive Officer | 2026-12-21 | $1,695.12 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-058218.txt) |
-| Gillespie Edward Oliver | Chief Executive Officer | 2026-12-22 | $6,220.80 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1156041/0001493152-26-058218.txt) |
-
 ## How to read this report
 
 The dollar amount is what insiders reported purchasing. It is not a suggested investment amount. Joint-owner filings, detected private deals, and issuers with collected amendments are excluded. These filters can omit valid purchases. Entry and exit rules still require profitability testing.
@@ -128,15 +94,10 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-17",
-  "as_of": "2026-12-23",
-  "generated_at": "2026-12-24T14:31:47-05:00",
+  "start": "2026-12-18",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T14:19:13-05:00",
   "indexes": [
-    {
-      "date": "2026-12-17",
-      "filings": 1065,
-      "amendments": 10
-    },
     {
       "date": "2026-12-18",
       "filings": 662,
@@ -158,8 +119,13 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
       "amendments": 21
     }
   ],
-  "errors": [],
-  "stored_filings": 3466,
+  "errors": [
+    {
+      "date": "2026-12-24",
+      "error": "could not fetch EDGAR daily index for 2026-12-24: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261224.idx"
+    }
+  ],
+  "stored_filings": 2391,
   "closed_dates": [
     "2026-12-19",
     "2026-12-20"
