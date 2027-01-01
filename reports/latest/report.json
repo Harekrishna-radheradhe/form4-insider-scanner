@@ -1,8 +1,8 @@
 {
   "coverage": {
-    "start": "2026-12-24",
-    "as_of": "2026-12-30",
-    "generated_at": "2026-12-31T15:31:58-05:00",
+    "start": "2026-12-25",
+    "as_of": "2026-12-31",
+    "generated_at": "2027-01-01T15:51:55-05:00",
     "indexes": [
       {
         "date": "2026-12-28",
@@ -18,15 +18,15 @@
         "date": "2026-12-30",
         "filings": 302,
         "amendments": 15
-      }
-    ],
-    "errors": [
+      },
       {
-        "date": "2026-12-24",
-        "error": "could not fetch EDGAR daily index for 2026-12-24: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261224.idx"
+        "date": "2026-12-31",
+        "filings": 290,
+        "amendments": 4
       }
     ],
-    "stored_filings": 1080,
+    "errors": [],
+    "stored_filings": 1374,
     "closed_dates": [
       "2026-12-25",
       "2026-12-26",
@@ -34,96 +34,6 @@
     ]
   },
   "clusters": [
-    {
-      "issuer_cik": "1901215",
-      "ticker": "BRNX",
-      "company": "BRENX LTD.",
-      "buyers": 3,
-      "total_value": 2995.3100000000004,
-      "purchases": [
-        {
-          "accession_number": "0001213900-26-132925",
-          "filing_date": "2026-12-28",
-          "accepted_datetime": "2026-12-28T12:11:56-05:00",
-          "issuer_cik": "1901215",
-          "issuer_name": "BRENX LTD.",
-          "issuer_ticker": "BRNX",
-          "insider_cik": "0002113833",
-          "insider_name": "Zimmerman Ofir",
-          "insider_title": "Chief Financial Officer",
-          "is_director": 0,
-          "is_officer": 1,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Ordinary Shares",
-          "transaction_date": "2026-12-24",
-          "transaction_code": "P",
-          "shares_amount": 1000.0,
-          "price_per_share": 0.76,
-          "total_value": 760.0,
-          "acquired_disposed": "A",
-          "shares_owned_after": 11125.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "Consists of: (i) 11,011 ordinary shares, no par value per share (\"Ordinary Shares\"); and (ii) 114 Ordinary Shares issuable upon exercise of outstanding share options that are exercisable within 60 days.",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132925.txt"
-        },
-        {
-          "accession_number": "0001213900-26-132926",
-          "filing_date": "2026-12-28",
-          "accepted_datetime": "2026-12-28T12:12:11-05:00",
-          "issuer_cik": "1901215",
-          "issuer_name": "BRENX LTD.",
-          "issuer_ticker": "BRNX",
-          "insider_cik": "0002097892",
-          "insider_name": "Brenmiller Nir",
-          "insider_title": "Chief Executive Officer",
-          "is_director": 1,
-          "is_officer": 1,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Ordinary Shares",
-          "transaction_date": "2026-12-24",
-          "transaction_code": "P",
-          "shares_amount": 586.0,
-          "price_per_share": 0.77,
-          "total_value": 451.22,
-          "acquired_disposed": "A",
-          "shares_owned_after": 23611.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "The price reported in Column 4 is a weighted average price. These ordinary shares, no par value per share (\"Ordinary Shares\") of BrenX Ltd. (the \"Company\") were purchased in multiple transactions at prices ranging from $0.7645 to $0.7793, inclusive. Upon request, the Reporting Person undertakes to furnish the Company, any security holder of the Company or the staff of the Securities and Exchange Commission with full details of the number of shares purchased at each individual price within the range specified in this footnote (1). Consists of: (i) 23,444 Ordinary Shares and (ii) 167 Ordinary Shares issuable upon exercise of outstanding share options that are exercisable within 60 days.",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132926.txt"
-        },
-        {
-          "accession_number": "0001213900-26-132927",
-          "filing_date": "2026-12-28",
-          "accepted_datetime": "2026-12-28T12:12:29-05:00",
-          "issuer_cik": "1901215",
-          "issuer_name": "BRENX LTD.",
-          "issuer_ticker": "BRNX",
-          "insider_cik": "0002097861",
-          "insider_name": "Brenmiller Doron",
-          "insider_title": "Chief Business Officer",
-          "is_director": 1,
-          "is_officer": 1,
-          "is_ten_percent_owner": 0,
-          "is_10b5_1": 0,
-          "security_title": "Ordinary Shares",
-          "transaction_date": "2026-12-24",
-          "transaction_code": "P",
-          "shares_amount": 2317.0,
-          "price_per_share": 0.77,
-          "total_value": 1784.0900000000001,
-          "acquired_disposed": "A",
-          "shares_owned_after": 13665.0,
-          "owner_count": 1,
-          "document_type": "4",
-          "footnotes": "Consists of: (i) 13,519 ordinary shares, no par value per share (\"Ordinary Shares\") and (ii) 146 Ordinary Shares issuable upon exercise of outstanding share options that are exercisable within 60 days.",
-          "filing_url": "https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132927.txt"
-        }
-      ]
-    },
     {
       "issuer_cik": "919567",
       "ticker": "RCG",

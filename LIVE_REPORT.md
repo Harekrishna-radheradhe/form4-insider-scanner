@@ -1,24 +1,12 @@
 # Live insider purchase report
 
-**PARTIAL COLLECTION — review errors before using candidates**
+**Collection complete for requested published indexes**
 
-Latest filing day covered — **2026-12-30**. Generated — 2026-12-31T15:31:58-05:00.
+Latest filing day covered — **2026-12-31**. Generated — 2027-01-01T15:51:55-05:00.
 
-1,080 filings collected. **2 candidate companies** meet the three-buyer rule.
+1,374 filings collected. **1 candidate companies** meet the three-buyer rule.
 
 Each company below has at least three distinct officers or directors reporting positive-price common-share purchases within seven calendar dates. Read the SEC filings before making a decision.
-
-**Collection has gaps. Review the errors below before using these results.**
-
-## BRNX — BRENX LTD.
-
-**3 buyers · $2,995.31 reported purchases**
-
-| Buyer | Role | Trade date | Reported value | Evidence |
-| --- | --- | --- | ---: | --- |
-| Zimmerman Ofir | Chief Financial Officer | 2026-12-24 | $760.00 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132925.txt) |
-| Brenmiller Nir | Chief Executive Officer | 2026-12-24 | $451.22 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132926.txt) |
-| Brenmiller Doron | Chief Business Officer | 2026-12-24 | $1,784.09 | [SEC filing](https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132927.txt) |
 
 ## RCG — RENN Fund, Inc.
 
@@ -38,9 +26,9 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
 
 ```json
 {
-  "start": "2026-12-24",
-  "as_of": "2026-12-30",
-  "generated_at": "2026-12-31T15:31:58-05:00",
+  "start": "2026-12-25",
+  "as_of": "2026-12-31",
+  "generated_at": "2027-01-01T15:51:55-05:00",
   "indexes": [
     {
       "date": "2026-12-28",
@@ -56,15 +44,15 @@ The dollar amount is what insiders reported purchasing. It is not a suggested in
       "date": "2026-12-30",
       "filings": 302,
       "amendments": 15
-    }
-  ],
-  "errors": [
+    },
     {
-      "date": "2026-12-24",
-      "error": "could not fetch EDGAR daily index for 2026-12-24: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261224.idx"
+      "date": "2026-12-31",
+      "filings": 290,
+      "amendments": 4
     }
   ],
-  "stored_filings": 1080,
+  "errors": [],
+  "stored_filings": 1374,
   "closed_dates": [
     "2026-12-25",
     "2026-12-26",
